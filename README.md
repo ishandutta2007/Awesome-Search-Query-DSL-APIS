@@ -1,6 +1,6 @@
 # Awesome-Search-Query-DSL-APIS
 
-# Top Search Query DSL & API Ecosystem
+## Top Search Query DSL & API Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Structured Query Languages, GraphQL Engines & Self-Hosted Search APIs*  
