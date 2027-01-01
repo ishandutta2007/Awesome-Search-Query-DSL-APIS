@@ -52,34 +52,34 @@ The global enterprise search, search-as-a-service, and query API market is estim
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Supabase (open source)](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
+- **[Supabase (open source)](https://github.com/supabase/supabase)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   **Open-source Firebase alternative with auto-generated REST/GraphQL APIs**—Data API exposes tables via PostgREST and pg_graphql [citation:7]. **2026 change**: new tables require **explicit Postgres GRANT** to be reachable via Data API [citation:7]. **Best for**: teams wanting instant APIs over Postgres with full data ownership—accepting the explicit-grant model for table exposure [citation:7].
 
-- **[Elasticsearch (open source)](https://github.com/elastic/elasticsearch)** [![GitHub stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
+- **[Elasticsearch (open source)](https://github.com/elastic/elasticsearch)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
   **Distributed search and analytics engine**—**AGPLv3 / SSPL / ELv2** licensing [citation:1]. **Query DSL**: the most comprehensive JSON-based search query language—full-text (`match`, `multi_match`, `query_string`), term-level (`term`, `range`, `exists`), compound (`bool`), joining (`nested`, `has_child`, `has_parent`), function score [citation:1]. **Typo tolerance**: requires explicit fuzzy queries (not default) [citation:1]. **Ranking**: custom ranking via function score queries; orderable ranking rules not supported natively [citation:1]. **Performance benchmark**: **5ms simple query**, **15ms complex**, **20ms faceted**, **25ms at 1M records** [citation:11]. **Best for**: teams needing the most feature-complete search DSL and complex queries—accepting resource intensity, complex setup, and higher operational cost [citation:11].
 
-- **[Meilisearch (open source)](https://github.com/meilisearch/meilisearch)** [![GitHub stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
+- **[Meilisearch (open source)](https://github.com/meilisearch/meilisearch)** [![GitHub_Stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
   **Lightning-fast, typo-tolerant search engine**—**MIT for Community Edition**, **BUSL-1.1 for Enterprise Edition** [citation:1]. **Features**: typo tolerance by default, orderable and custom ranking rules, query field weights, faceted search, geo search, filtering with SQL-like syntax, distinct attributes, document joins/hydration, embedding generation (OpenAI, HuggingFace, Ollama, REST embedders), multi-index and federated search [citation:1]. **Performance benchmark**: **3ms simple query**, **10ms complex**, **15ms faceted**, **20ms at 1M records** [citation:11]. **Setup**: simple—lower resource usage than Elasticsearch [citation:11]. **Limitations**: fewer advanced features than Elasticsearch, smaller ecosystem [citation:11]. **Best for**: teams wanting Algolia-like search on-premise with simple setup and low resource usage—accepting moderate scale limits (<10M records recommended) [citation:11].
 
-- **[Hasura GraphQL Engine (open source)](https://github.com/hasura/graphql-engine)** [![GitHub stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers)  
+- **[Hasura GraphQL Engine (open source)](https://github.com/hasura/graphql-engine)** [![GitHub_Stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers)  
   **Open-source GraphQL Engine (Apache 2.0)**—V3 (DDN) supports PostgreSQL, MongoDB, ClickHouse, MS SQL Server; custom business logic via TypeScript, Python, and Go Connector SDKs [citation:6]. **V2**: current stable version—Apache 2.0 [citation:6]. **Instant GraphQL APIs**: queries, mutations, subscriptions over tracked tables with row/column permissions. **Best for**: teams wanting instant GraphQL APIs over multiple data sources with custom business logic—accepting that V3 is the future direction [citation:6].
 
-- **[Typesense (open source)](https://github.com/typesense/typesense)** [![GitHub stars](https://img.shields.io/github/stars/typesense/typesense?style=social&color=white)](https://github.com/typesense/typesense/stargazers)  
+- **[Typesense (open source)](https://github.com/typesense/typesense)** [![GitHub_Stars](https://img.shields.io/github/stars/typesense/typesense?style=social&color=white)](https://github.com/typesense/typesense/stargazers)  
   **Fully open-source (GPL-3) typo-tolerant search engine**—no limits on records or operations when self-hosted [citation:1][citation:13]. **Features**: typo tolerance, custom ranking rules, query field weights, faceted search (faceted fields must be searchable; faceting can take seconds when >10M facet values), geo search, filtering, distinct attributes, document joins/hydration, embedding generation (built-in ONNX, OpenAI, Azure OpenAI, GCP Vertex AI) [citation:1]. **Performance benchmark**: **3ms simple query**, **10ms complex**, **15ms faceted**, **20ms at 1M records** [citation:11]. **Upgrade path**: documents automatically reindexed on upgrade [citation:1]. **Limitations**: **no federated search** (multi-index returns separate result sets); ranking rule order cannot be changed [citation:1]. **Best for**: teams wanting a fully open-source Algolia alternative with typo tolerance and no per-record limits—accepting no federated search and limited ranking customization [citation:1].
 
-- **[ZincSearch](https://github.com/zincsearch/zincsearch)** [![GitHub stars](https://img.shields.io/github/stars/zincsearch/zincsearch?style=social&color=white)](https://github.com/zincsearch/zincsearch/stargazers)  
+- **[ZincSearch](https://github.com/zincsearch/zincsearch)** [![GitHub_Stars](https://img.shields.io/github/stars/zincsearch/zincsearch?style=social&color=white)](https://github.com/zincsearch/zincsearch/stargazers)  
   **Lightweight, Go-based search engine**—a drop-in alternative to Elasticsearch for log and full-text search with minimal memory footprint. **Best for**: teams wanting Elasticsearch-compatible ingestion and query APIs without JVM overhead.
 
-- **[Tantivy](https://github.com/quickwit-oss/tantivy)** [![GitHub stars](https://img.shields.io/github/stars/quickwit-oss/tantivy?style=social&color=white)](https://github.com/quickwit-oss/tantivy/stargazers)  
+- **[Tantivy](https://github.com/quickwit-oss/tantivy)** [![GitHub_Stars](https://img.shields.io/github/stars/quickwit-oss/tantivy?style=social&color=white)](https://github.com/quickwit-oss/tantivy/stargazers)  
   **Full-text search engine library in Rust**—inspired by Apache Lucene, powering distributed search engines like Quickwit. **Best for**: Rust developers building custom, high-performance search engines and query DSLs.
 
-- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
   **Community-driven, Apache-2.0 search and analytics suite**—forked from Elasticsearch 7.10.2. **Query DSL**: compatible with Elasticsearch Query DSL with SQL and PPL (Piped Processing Language) support. **Best for**: teams wanting Elasticsearch-compatible query DSL without SSPL licensing.
 
-- **[Apache Lucene](https://github.com/apache/lucene)** [![GitHub stars](https://img.shields.io/github/stars/apache/lucene?style=social&color=white)](https://github.com/apache/lucene/stargazers)  
+- **[Apache Lucene](https://github.com/apache/lucene)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/lucene?style=social&color=white)](https://github.com/apache/lucene/stargazers)  
   **Java search library**—the indexing and search core beneath Elasticsearch and Solr. **Capabilities**: full-text search, vector search, faceting, highlighting. **Best for**: Java developers wanting to embed search capabilities without a full platform.
 
-- **[Apache Solr](https://github.com/apache/solr)** [![GitHub stars](https://img.shields.io/github/stars/apache/solr?style=social&color=white)](https://github.com/apache/solr/stargazers)  
+- **[Apache Solr](https://github.com/apache/solr)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/solr?style=social&color=white)](https://github.com/apache/solr/stargazers)  
   **Open-source enterprise search platform built on Lucene**—provides faceted search, hit highlighting, and rich document handling. **Best for**: teams wanting a mature search platform with strong administrative UI.
 
 **Frameworks for building custom systems**: For **typo-tolerant search with simple setup**, **Meilisearch** provides MIT-licensed community edition with typo tolerance by default and low resource usage—accepting moderate scale limits [citation:1][citation:11]. For **fully open-source search with no per-record limits**, **Typesense** provides GPL-3 licensed engine with built-in embedding generation—accepting no federated search [citation:1][citation:13]. For **instant GraphQL APIs over databases**, **Hasura** provides Apache 2.0 GraphQL Engine with V3 supporting PostgreSQL, MongoDB, ClickHouse, and MS SQL Server [citation:6]. For **the most feature-complete search query DSL**, **Elasticsearch** provides JSON-based Query DSL with full-text, term-level, compound, joining, and function score queries—accepting resource intensity and operational complexity [citation:1][citation:11]. **No open-source project matches Algolia's hosted service with zero infrastructure management**—Algolia handles infrastructure, performance, and reliability as part of the subscription [citation:2].
@@ -118,3 +118,12 @@ Thank you for exploring **Awesome Search Query DSL & APIs**! If you found this c
 
 **Made for developers, search engineers, and platform teams evaluating search query DSL and API infrastructure.**  
 Let's make query API choices more open, DSL-aware, and honestly scoped.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Search-Query-DSL-APIS&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Search-Query-DSL-APIS_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Search-Query-DSL-APIS_growth.svg">
+  </picture>
+</a>
